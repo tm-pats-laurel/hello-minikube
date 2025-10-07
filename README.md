@@ -204,14 +204,6 @@ Get Minikube IP: `minikube ip` or `make minikube-ip`
 - [Kubernetes Guide](docs/KUBERNETES_DEPLOYMENT.md) - Architecture & deployment
 - [Nginx Integration](docs/NGINX_INTEGRATION.md) - Proxy configuration
 
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📝 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
 ## 🆘 Need Help?
 
 1. Check the [Quick Start Guide](docs/QUICK_START.md)
